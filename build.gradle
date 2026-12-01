@@ -1,5 +1,5 @@
 plugins {
-    id 'dev.latvian.mods.fabric-loom' version '1.5.3'
+    id 'dev.latvian.mods.fabric-loom'
     id 'maven-publish'
 }
 

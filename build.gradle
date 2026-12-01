@@ -1,15 +1,7 @@
-buildscript {
-    repositories {
-        maven { url = 'https://plugins.gradle.org/m2/' }
-        mavenCentral()
-    }
-    dependencies {
-        classpath "dev.latvian.mods:fabric-loom:1.5.3"
-    }
+plugins {
+    id 'dev.latvian.mods.fabric-loom' version '1.5.3'
+    id 'maven-publish'
 }
-
-apply plugin: 'dev.latvian.mods.fabric-loom'
-apply plugin: 'maven-publish'
 
 version = project.modVersion
 group = project.modGroup

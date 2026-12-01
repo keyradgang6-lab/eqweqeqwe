@@ -4,7 +4,6 @@ plugins {
 
 version = project.modVersion
 group = project.modGroup
-archivesBaseName = project.modBaseName
 
 java {
     sourceCompatibility = JavaVersion.VERSION_21
@@ -18,7 +17,8 @@ repositories {
 dependencies {
 }
 
-tasks.named('jar') {
+jar {
+    archiveBaseName = project.modBaseName
     manifest {
         attributes([
             "Specification-Title": project.name,

@@ -22,6 +22,9 @@ jobs:
           java-version: '21'
           distribution: temurin
 
+      - name: مجوز اجرا برای gradlew
+        run: chmod +x ./gradlew
+
       - name: ساخت مود
         run: ./gradlew --no-daemon build
 

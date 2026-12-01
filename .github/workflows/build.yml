@@ -26,7 +26,7 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.10.2'
-          validation: false
+          validate-wrappers: false
 
       - name: ساخت مود
         run: ./gradlew --no-daemon build
